@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="Lab7_ExerA.css">
+</head>
+<body>
+    <!--
+    Error 1 (Line 8): .banner has position: static, so the title cannot be placed on the image; should be position: relative
+    Error 2 (Line 12): rgb(0, 0, 0) is solid black; should be rgba(0, 0, 0, 0.5) for transparency
+    Error 3 (Line 39): getElementsByClassName("slides") but the class is "slide"
+    Error 4 (Line 45): slides[slideIndex] is off by one; should be slides[slideIndex - 1]
+    Error 5 (Line 46): setTimeout(showSlides(), 3000) calls the function immediately; should be setTimeout(showSlides, 3000)
+    Error 6 (Line 51): getElementById("Join") but the id is "join"
+    Error 7 (Line 52): progress <= 100 allows 110%; should be progress < 100
+    Error 8 (Line 54): style.width = progress has no unit; should be progress + "%"
+    Error 9 (Line 58): querySelector("collapsible") is missing the dot; should be ".collapsible"
+    Error 10 (Line 61): panel.style.display = "block" assigns instead of comparing; should be ===
+  -->
+
+  <nav class="sidenav">
+    <a href="#home">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#progress">Progress</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+
+  <div class="main">
+    <div class="banner" id="home">
+        <img src="BannerBeach.jpeg" alt="Students cleaning the beach">
+        <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+    </div>
+
+    <div id="gallery">
+        <div class="slide"><img src="Cleaning.png" alt="Beach clean-up"></div>
+        <div class="slide"><img src="PlantingTree.avif" alt="Tree planting"></div>
+        <div class="slide"><img src="Booth" alt="Recycling booth"></div>
+    </div>
+
+    <div id="progress">
+        <h2>Volunteer Registration Progress</h2>
+        <div class="progress-container">
+            <div class="progress-bar" id="bar"></div>
+        </div>
+
+        <p>Progress: <span id="percent">0%</span></p>
+        <p id="message"></p>
+        <button id="join">Join as Volunteer</button>
+
+        <button id="reset">Reset</button>
+    </div>
+
+    <div id="faq">
+        <h2>Frequently Asked Question</h2>
+
+        <button class="collapsible">Who can join?</button>
+        <div class="content"><p>All UMT Students are welcome.</p></div>
+
+        <button class="collapsible">What should I bring?</button>
+        <div class="content"><p>Bring a water bottle, gloves and a cap.</p></div>
+
+        <button class="collapsible">Where do we meet?</button>
+        <div class="content"><p>At the main gate at 8.00 AM.</p></div>
+    </div>
+  </div>
+
+  <script src="Lab7_ExerA.js"></script>
+</body>
+</html>

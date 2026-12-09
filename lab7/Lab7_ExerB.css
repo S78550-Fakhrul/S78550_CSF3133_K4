@@ -1,0 +1,172 @@
+/* ===== PAGE ===== */
+html {
+  scroll-behavior: smooth;           /* smooth scrolling for the side nav */
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* ===== 2. SIDE NAVIGATION: fixed on the left ===== */
+.sidenav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 150px;
+  height: 100%;
+  background-color: #145a32;
+  padding-top: 20px;
+}
+.sidenav a {
+  display: block;
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+}
+.sidenav a:hover {
+  background-color: #27ae60;         /* hover effect */
+}
+
+/* ===== MAIN CONTENT: space for the side navigation ===== */
+.main {
+  margin-left: 170px;
+}
+section {
+  padding: 20px;
+}
+
+/* ===== 1. BANNER: transparent text in the centre ===== */
+.banner {
+  position: relative;                /* the overlay is placed inside this box */
+}
+.banner img {
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+.overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  padding: 15px 30px;
+  background-color: rgba(0, 0, 0, 0.5);   /* semi-transparent */
+}
+.overlay h1,
+.overlay p {
+  margin: 5px 0;
+}
+
+/* ===== 3. PROFILE CARD ===== */
+.card {
+  max-width: 300px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;                /* makes the image round */
+  object-fit: cover;
+}
+.job-title {
+  color: #666666;
+  font-style: italic;
+}
+.social a {
+  margin: 0 6px;
+}
+button {
+  padding: 10px 20px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #145a32;
+}
+
+/* ===== 4. JOIN SECTION: form on a background image ===== */
+#join {
+  background-image: url("join-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 40px 20px;
+}
+.signup {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.9);   /* readable on top of the image */
+  border-radius: 8px;
+}
+.signup label {
+  display: block;
+  font-weight: bold;
+}
+.signup input,
+.signup select {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px;
+  margin: 4px 0 12px;
+}
+
+/* ===== 5. PROGRESS BAR ===== */
+.progress-box {
+  max-width: 400px;
+  margin: 0 auto 15px;
+  padding: 15px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+}
+.progress-box h2 {
+  margin-top: 0;
+}
+.progress-container {
+  background: #e0e0e0;
+  height: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.progress-bar {
+  background: #27ae60;
+  height: 100%;
+  width: 0;
+}
+#formStatus {
+  color: #145a32;
+  font-weight: bold;
+}
+
+/* ===== MEDIA QUERY: screens narrower than 768px ===== */
+@media (max-width: 767px) {
+  .sidenav {
+    width: 90px;                     /* narrower side nav */
+  }
+  .sidenav a {
+    padding: 10px 8px;
+    font-size: 14px;
+  }
+  .main {
+    margin-left: 100px;
+  }
+  .signup,
+  .progress-box {
+    max-width: 100%;                 /* form uses the full width */
+    padding: 15px;
+  }
+  .signup input,
+  .signup select {
+    font-size: 16px;                 /* larger text for easy typing */
+  }
+}
