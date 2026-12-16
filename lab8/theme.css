@@ -1,0 +1,137 @@
+/* ===== 8. THEME VARIABLES: override Bootstrap ===== */
+:root {
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;                     /* RGB of #0E7490 (needed for bg-primary) */
+  --bs-body-font-family: 'Inter', system-ui, sans-serif;
+  --bs-body-color: #22333B;
+  --bs-body-color-rgb: 34, 51, 59;
+}
+
+/* ===== HEADINGS: Playfair Display ===== */
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: 'Playfair Display', serif;
+}
+.navbar-brand {
+  font-weight: 700;
+}
+
+/* ===== SECTION TITLES with an accent underline ===== */
+.section-title {
+  color: var(--brand-dark);
+}
+.section-title::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  background-color: var(--brand-accent);
+  margin-top: 8px;
+}
+.section-title.text-center::after {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ===== BACKGROUNDS ===== */
+.bg-sand {
+  background-color: var(--brand-sand);
+}
+
+/* ===== BRANDED BUTTON: our own class ===== */
+.btn-brand {
+  --bs-btn-color: #22333B;
+  --bs-btn-bg: #F2B544;
+  --bs-btn-border-color: #F2B544;
+  --bs-btn-hover-color: #22333B;
+  --bs-btn-hover-bg: #E0A030;
+  --bs-btn-hover-border-color: #E0A030;
+  --bs-btn-active-color: #22333B;
+  --bs-btn-active-bg: #D4952A;
+  --bs-btn-active-border-color: #D4952A;
+  font-weight: 600;
+}
+
+/* ===== NAVBAR: active link ===== */
+.navbar-dark {
+  --bs-navbar-active-color: #F2B544;
+}
+.navbar-nav .nav-link.active {
+  border-bottom: 2px solid #F2B544;
+}
+
+/* ===== HERO CAROUSEL: gradient backgrounds with cover ===== */
+.hero-slide {
+  height: 440px;
+  background-size: cover;
+  background-position: center;
+}
+.hero-inner {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 4rem;
+}
+.hero-inner h1,
+.hero-inner h2,
+.hero-inner p {
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);          /* dark text-shadow for readability */
+}
+.hero-1 { background-image: linear-gradient(135deg, #0E7490, #0B3C49); }
+.hero-2 { background-image: linear-gradient(135deg, #0B3C49, #B7791F); }
+.hero-3 { background-image: linear-gradient(135deg, #22333B, #0E7490); }
+
+/* ===== ROOM CARDS ===== */
+.card {
+  border-radius: 0.75rem;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.card:hover {
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+  transform: translateY(-4px);
+}
+/* Beach image styling */
+.beach-image {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.beach-image:hover {
+    transform: scale(1.02);
+}
+.room-img {
+  height: 160px;
+  background-size: cover;
+  background-position: center;
+}
+.room-1 { background-image: linear-gradient(135deg, #8CC8D6, #0E7490); }
+.room-2 { background-image: linear-gradient(135deg, #F2B544, #0E7490); }
+.room-3 { background-image: linear-gradient(135deg, #BFE3EC, #0B3C49); }
+
+/* ===== FOOTER ===== */
+.site-footer {
+  background-color: var(--brand-dark);
+}
+.site-footer h5 {
+  font-family: 'Inter', sans-serif;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.site-footer a {
+  color: #ffffff;
+}
+.site-footer address {
+  margin-bottom: 0;
+}

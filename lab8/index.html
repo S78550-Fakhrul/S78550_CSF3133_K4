@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pantai Permai Resort</title>
+
+  <!-- 1. PAGE SETUP: Bootstrap CSS first, Google Fonts, then our theme -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+
+  <!-- 2. NAVBAR: sticky, with logo, toggler, four links and an offer button -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+        <!-- Logo: small inline SVG (sun over the sea) -->
+        <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="13" r="8" fill="#F2B544"></circle>
+          <path d="M2 22 Q9 17 16 22 T30 22 V30 H2 Z" fill="#ffffff"></path>
+        </svg>
+        <span>Pantai Permai</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#rooms">Rooms</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3">
+            <button type="button" class="btn btn-brand btn-sm" data-bs-toggle="modal" data-bs-target="#offerModal">Today's Offer</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 3. HERO CAROUSEL: three slides, indicators and previous/next controls -->
+  <header id="home">
+    <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+
+      <div class="carousel-inner">
+        <div class="carousel-item active hero-slide hero-1">
+          <div class="hero-inner text-white">
+            <h1 class="display-3">Wake Up to the South China Sea</h1>
+            <p class="lead">Beachfront rooms, local food and sunrise every morning.</p>
+            <a href="#rooms" class="btn btn-brand btn-lg">View Our Rooms</a>
+          </div>
+        </div>
+        <div class="carousel-item hero-slide hero-2">
+          <div class="hero-inner text-white">
+            <h2 class="display-3">Fresh Seafood, Every Evening</h2>
+            <p class="lead">Dine by the shore with dishes cooked by local chefs.</p>
+            <a href="#about" class="btn btn-brand btn-lg">About the Resort</a>
+          </div>
+        </div>
+        <div class="carousel-item hero-slide hero-3">
+          <div class="hero-inner text-white">
+            <h2 class="display-3">Plan Your Family Getaway</h2>
+            <p class="lead">Chalets with space for everyone, a short walk from the pool.</p>
+            <a href="#contact" class="btn btn-brand btn-lg">Send an Enquiry</a>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 4. ABOUT: two columns on md and up, stacked on small screens -->
+  <section id="about" class="py-5">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-md-6">
+          <h2 class="section-title">About the Resort</h2>
+          <p>Pantai Permai Resort is a 42-room family resort on the quiet end of Pantai Batu Buruk, ten minutes from Kuala Terengganu city centre.</p>
+          <p>Wake up to the sound of the waves, enjoy local breakfast on the terrace and spend the day on the beach or by the pool.</p>
+        </div>
+        <div class="col-md-6">
+            <img src="Pantai.jpeg"
+            class="img-fluid beach-image"
+            alt="Beautiful beach at Pantai Permai">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ROOMS: three cards in one responsive row, equal height with h-100 -->
+  <section id="rooms" class="py-5 bg-sand">
+    <div class="container">
+      <h2 class="section-title text-center mb-4">Our Rooms</h2>
+
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-img-top room-img room-1"></div>
+            <div class="card-body">
+              <h3 class="card-title h5">Garden Room</h3>
+              <p class="card-text">Queen bed, garden view, air-conditioned, suitable for two guests.</p>
+              <span class="badge text-bg-secondary">Sleeps 2</span>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center bg-white">
+              <span class="fw-semibold">RM 180<small class="text-muted fw-normal">/night</small></span>
+              <a href="#contact" class="btn btn-brand btn-sm">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100 border-primary">
+            <div class="card-img-top room-img room-2"></div>
+            <div class="card-body">
+              <h3 class="card-title h5">Sea View Deluxe</h3>
+              <p class="card-text">King bed, private balcony facing the sea, breakfast for two included.</p>
+              <span class="badge text-bg-warning">Most popular</span>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center bg-white">
+              <span class="fw-semibold">RM 280<small class="text-muted fw-normal">/night</small></span>
+              <a href="#contact" class="btn btn-brand btn-sm">Book</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-img-top room-img room-3"></div>
+            <div class="card-body">
+              <h3 class="card-title h5">Family Chalet</h3>
+              <p class="card-text">Two bedrooms, living area and a small kitchen, a short walk from the pool.</p>
+              <span class="badge text-bg-secondary">Sleeps 5</span>
+            </div>
+            <div class="card-footer d-flex justify-content-between align-items-center bg-white">
+              <span class="fw-semibold">RM 420<small class="text-muted fw-normal">/night</small></span>
+              <a href="#contact" class="btn btn-brand btn-sm">Book</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. FAQ ACCORDION: one answer open at a time -->
+      <h3 class="h4 mt-5 mb-3">Frequently Asked Questions</h3>
+      <div class="accordion" id="faq">
+        <div class="accordion-item">
+          <h4 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">What time is check-in?</button>
+          </h4>
+          <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faq">
+            <div class="accordion-body">Check-in starts at 2 p.m. and check-out is at 12 noon.</div>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <h4 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">Do you accept walk-in guests?</button>
+          </h4>
+          <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faq">
+            <div class="accordion-body">Yes, subject to availability. We recommend booking ahead on weekends.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. BOOKING FORM: on the grid, with validation -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="section-title text-center mb-4">Booking Enquiry</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+
+          <!-- Success alert, shown by JavaScript when the form is valid -->
+          <div id="formSuccess" class="alert alert-success d-none" role="alert">Thank you! Your enquiry has been sent.</div>
+
+          <form id="bookingForm" class="row g-3 needs-validation" novalidate>
+            <div class="col-md-6">
+              <label for="fullName" class="form-label">Full name</label>
+              <input type="text" class="form-control" id="fullName" required>
+              <div class="invalid-feedback">Please enter your full name.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="email" class="form-label">Email address</label>
+              <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+              <div class="invalid-feedback">Please enter a valid e-mail address.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="roomType" class="form-label">Room type</label>
+              <select class="form-select" id="roomType" required>
+                <option value="" selected>Choose a room...</option>
+                <option value="garden">Garden Room</option>
+                <option value="sea">Sea View Deluxe</option>
+                <option value="chalet">Family Chalet</option>
+              </select>
+              <div class="invalid-feedback">Please choose a room type.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="checkin" class="form-label">Check-in date</label>
+              <input type="date" class="form-control" id="checkin" required>
+              <div class="invalid-feedback">Please choose a check-in date.</div>
+            </div>
+            <div class="col-md-6">
+              <label for="nights" class="form-label">Number of nights</label>
+              <div class="input-group has-validation">
+                <span class="input-group-text">Nights</span>
+                <input type="number" class="form-control" id="nights" min="1" value="2" required>
+                <div class="invalid-feedback">Enter at least 1 night.</div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <label for="guests" class="form-label">Number of guests</label>
+              <input type="number" class="form-control" id="guests" min="1" max="6" value="2" required>
+              <div class="invalid-feedback">Enter between 1 and 6 guests.</div>
+            </div>
+            <div class="col-12">
+              <label for="request" class="form-label">Special request</label>
+              <textarea class="form-control" id="request" rows="3" placeholder="Halal breakfast, late arrival, baby cot..."></textarea>
+            </div>
+            <div class="col-12">
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="terms" required>
+                <label class="form-check-label" for="terms">I agree to the booking terms.</label>
+                <div class="invalid-feedback">You must agree before sending.</div>
+              </div>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-brand btn-lg">Send Enquiry</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. FOOTER: address, quick links, opening hours and copyright -->
+  <footer class="site-footer py-5 text-white">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-4">
+          <h3>Pantai Permai Resort</h3>
+          <address>Lot 24, Jalan Pantai Batu Buruk,<br>20400 Kuala Terengganu, Terengganu</address>
+        </div>
+        <div class="col-md-4">
+          <h3>Quick Links</h3>
+          <ul class="list-unstyled">
+            <li><a href="#about">About</a></li>
+            <li><a href="#rooms">Rooms</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h3>Opening Hours</h3>
+          <p>Reception: 24 hours<br>Restaurant: 7 a.m. to 11 p.m.</p>
+        </div>
+      </div>
+      <hr>
+      <p class="text-center mb-0">&copy; <span id="year">2026</span> Pantai Permai Resort. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- 7. MODAL: today's offer -->
+  <div class="modal fade" id="offerModal" tabindex="-1" role="dialog" aria-labelledby="offerModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="offerModalLabel">Today's Offer</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">Book two nights and get a free breakfast for two. Valid this week only.</div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <a href="#contact" class="btn btn-brand" data-bs-dismiss="modal">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1. PAGE SETUP: Bootstrap bundle first, then our script, just before the closing body tag -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/theme.js"></script>
+</body>
+</html>
